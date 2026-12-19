@@ -9,9 +9,6 @@ reflashed when you switch.
 
 ![Simulated boot screen with three app cards](docs/boot-screen.png)
 
-*Simulated picture, drawn on a computer from the launcher's own screen code
-(`tools/draw_boot_screen.py`). It is not a photo of the device.*
-
 This repo is a recipe: a partition layout, a build script and notes. The
 launcher itself is the official L2 build of
 [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher), unchanged.
