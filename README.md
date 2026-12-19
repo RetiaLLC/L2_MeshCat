@@ -16,8 +16,9 @@ This repo is a recipe: a partition layout, a build script and notes. The
 launcher itself is the official L2 build of
 [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher), unchanged.
 
-> **Status: pre-release.** Everything under [What was checked](#what-was-checked)
-> was done on a single L2 Pro. No second board has run it yet.
+> **Status:** tested on a single L2 Pro. Everything under
+> [What was checked](#what-was-checked) was done on that board. No second
+> board has run it yet.
 
 > **Set the radio region before you transmit.** On a freshly flashed board
 > Meshtastic has no region, MeshCore starts on its EU default (869.618 MHz)
