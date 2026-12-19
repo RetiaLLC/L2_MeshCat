@@ -1,0 +1,15 @@
+# Local only: device backups, downloads, build output and firmware files.
+# Firmware goes on the release page, not in git.
+backup/
+build/
+dl/
+out/
+sd/
+bm-launcher/
+*.bin
+*.part
+NOTES-local.md
+lfsx.py
+mkfs.py
+__pycache__/
+.DS_Store
